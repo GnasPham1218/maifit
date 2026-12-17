@@ -114,6 +114,17 @@ cd backend
 
 It needs Ollama, the ingested sources and a Gemini key, and it uses real API calls. Run it after changing a prompt, a model or the retrieval settings.
 
+### Photo evaluation
+
+Weighed meals in [`tools/vision-eval`](../tools/vision-eval/README.md) go through the real prompt, model and food matching, to measure how far the gram estimates are from a kitchen scale:
+
+```bash
+cd backend
+./mvnw spring-boot:run -Dspring-boot.run.profiles=vision-eval
+```
+
+It needs the database, a Gemini key and the photos, which are not in the repository. It does not need Ollama.
+
 ## Troubleshooting
 
 | Symptom | Cause |
