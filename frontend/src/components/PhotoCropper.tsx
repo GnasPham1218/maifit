@@ -168,8 +168,8 @@ export function PhotoCropper({ src, remaining, onConfirm, onUseOriginal, onCance
 
         <div className="grid gap-4 p-4">
           <ul className="grid list-disc gap-1 pl-5 text-sm text-white/75">
-            <li>Kéo ảnh để đưa đĩa ăn vào khung, chụm hai ngón để phóng to.</li>
-            <li>Chụp từng bữa riêng; để chảo, nồi, dụng cụ ra ngoài khung.</li>
+            <li>Kéo ảnh để trọn miệng tô hoặc đĩa nằm trong khung, chụm hai ngón để phóng to.</li>
+            <li>Giữ đũa, thìa trong khung; để chảo, nồi và món của người khác ra ngoài.</li>
           </ul>
           <div className="grid grid-cols-2 gap-3">
             <Button variant="hero" onClick={onCancel} disabled={busy}>Chọn ảnh khác</Button>

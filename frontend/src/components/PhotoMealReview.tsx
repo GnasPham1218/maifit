@@ -17,6 +17,7 @@ import { FoodChooser } from './FoodChooser';
 import { FatTrimSlider } from './FatTrimSlider';
 import { MacroLine } from './MacroLine';
 import { PhotoCropper } from './PhotoCropper';
+import { PhotoGuide } from './PhotoGuide';
 
 interface Props {
   mealType: MealType;
@@ -265,15 +266,7 @@ export function PhotoMealReview({ mealType, foods, foodsById, onSave, onManual }
 
       {status === 'idle' && (
         <>
-          <div className="grid gap-3 rounded-2xl bg-soft p-4 text-sm">
-            <p className="font-semibold">Chụp sao cho AI đoán đúng</p>
-            <ul className="grid list-disc gap-1.5 pl-5 text-muted">
-              <li>Chụp từ trên xuống, đủ sáng, thấy cả đĩa hoặc bát.</li>
-              <li>Đứng xa hơn một chút để chừa viền quanh món: bước sau bạn sẽ cắt lại khung vuông.</li>
-              <li>Chụp từng bữa riêng; để chảo, nồi, dụng cụ ra ngoài khung.</li>
-            </ul>
-            <p className="text-muted">AI chỉ gợi ý món và số gram. Calo tính từ bảng dữ liệu, bạn kiểm tra lại trước khi lưu.</p>
-          </div>
+          <PhotoGuide />
           <div className="grid gap-3 sm:grid-cols-2">
             <Button size="lg" onClick={() => cameraInput.current?.click()}>
               <Camera aria-hidden="true" className="size-5" /> Chụp ảnh
