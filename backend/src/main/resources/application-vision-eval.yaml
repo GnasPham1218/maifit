@@ -1,0 +1,17 @@
+# Profile "vision-eval": measures photo recognition on the weighed meals of tools/vision-eval, then exits.
+# Run from backend/ (Postgres with the foods, a Gemini key in .env; Ollama is not needed):
+#   ./mvnw spring-boot:run -Dspring-boot.run.profiles=vision-eval
+# Try it first with one photo:
+#   ./mvnw spring-boot:run -Dspring-boot.run.profiles=vision-eval -Dspring-boot.run.arguments=--app.vision-eval.limit=1
+server:
+  port: 0              # any free port, so a normal backend can keep running on 8080 at the same time
+  address: 127.0.0.1   # the short-lived web server of this run is never reachable from the network
+app:
+  vision-eval:
+    dir: ../tools/vision-eval
+    split: dev          # dev = while tuning the prompt. test = once, for the final number
+    modes: CROP,FULL    # CROP = the square frame, FULL = the whole photo
+    runs: 3             # the model does not answer the same grams twice
+    limit: 0            # only the first N photos, 0 = all
+    # Wait between calls, same reason as chat-eval: the free dev key allows 15 requests per minute
+    pause: 4500ms

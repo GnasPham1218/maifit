@@ -1,0 +1,42 @@
+photo,split,container,diameter_cm,has_utensil,crop_y,mask,note,original_file
+001.jpg,dev,BOWL,,true,124,618 1672 362 131,,67aedabf-2d2e-4a85-8efd-41d0e9fc56a5.jpg
+002.jpg,dev,BOWL,,true,433,,,cf9b8a3c-aafd-4af2-a911-379b63ed7b0b.jpg
+003.jpg,test,BOWL,,false,288,343 1373 290 127,,c557051b-172d-49e3-b0cd-401d4efa994d.jpg
+004.jpg,dev,BOWL,,true,332,,,ecd9571f-fc31-4c6e-a4cf-621351e782f7.jpg
+005.jpg,dev,BOWL,,true,612,,fish bones visible,b3518d27-8350-4aac-b419-577e71023580.jpg
+006.jpg,dev,BOWL,,false,315,398 1572 385 124,,4b7f94f7-1f1c-4162-9d60-3c4a227bcf28.jpg
+007.jpg,test,BOWL,,true,524,,,ad2e9887-63c1-419e-8945-0ae129034c63.jpg
+008.jpg,dev,BOWL,,true,439,,,1cae0f41-7fef-4933-bb77-4d3d813a916e.jpg
+009.jpg,dev,BOWL,,false,420,287 1660 335 91,beef includes fried onion,34401fda-0d70-4b49-86e5-d250d0a934e4.jpg
+010.jpg,dev,BOWL,,false,507,,,7e0f44bd-abc0-4b6a-acc0-7c7ed093ebfa.jpg
+011.jpg,dev,BOWL,,false,570,,,9eda41a0-9026-4181-8725-dfa50cc48ed0.jpg
+012.jpg,test,BOWL,,false,466,138 1474 270 180,,9f1a48f0-613c-4053-b72b-0ccf089d89e1.jpg
+013.jpg,dev,BOWL,,true,659,,beef includes fried onion,0be1ac48-4af8-452c-8f02-98ef3f9c660e.jpg
+014.jpg,test,BOWL,,false,439,,beef includes fried onion,6d5033f3-fc6b-4353-a3c5-43078d3f741c.jpg
+015.jpg,test,BOWL,,true,450,,beef includes fried onion,78a32575-2d8a-4857-9f33-053e18675abf.jpg
+016.jpg,dev,BOWL,,true,398,,,c8ea69c4-ae5c-4cbc-80e2-05b17a8bae94.jpg
+017.jpg,test,BOWL,,false,433,,beef includes fried onion,ab7eac91-1a15-4f5c-a802-a4c4e55e8f33.jpg
+018.jpg,test,BOWL,,true,450,430 1725 360 90,,60663a98-2044-4106-8a97-82e348f94bfc.jpg
+019.jpg,dev,BOWL,,true,617,,,7aaf908c-a1e7-4644-9541-06670729b8cf.jpg
+020.jpg,test,BOWL,,true,447,,,fd7a2d86-e8f3-430a-86a6-e3c4b9df7ef1.jpg
+021.jpg,dev,BOWL,,true,340,400 1560 350 80,a visible piece of pumpkin was not weighed: a Bí đỏ guess is not a mistake,1783713b-8959-4000-8403-d69929a61012.jpg
+022.jpg,test,BOWL,,false,373,,,d2a82b2f-a93a-4a3f-8e2d-8c9b13fa47ff.jpg
+023.jpg,dev,BOWL,,true,378,,,e026e072-c80e-4b6a-871c-ccc87bbc9b1d.jpg
+024.jpg,dev,BOWL,,true,474,,,30369ca6-3d1d-4c98-aa8d-3f76e00c1a04.jpg
+025.jpg,dev,BOWL,,true,384,,,68326c87-a06d-472f-af09-1ba339299c30.jpg
+026.jpg,test,BOWL,,true,516,,,c243da4f-b07f-4c43-a4be-2d43ce643f91.jpg
+027.jpg,dev,BOWL,,true,502,,,0a52d2b5-4bdc-4e93-8791-324a908cf691.jpg
+028.jpg,dev,BOWL,,false,362,,,e5666d25-bce1-4dc5-990b-5701981cb4b1.jpg
+029.jpg,dev,BOWL,,true,447,,,bbfe7396-382c-4113-9da7-e8f1c5a63411.jpg
+030.jpg,dev,BOWL,,true,142,,,1f8ce5f4-3bda-479a-8d8a-3a49da35b953.jpg
+031.jpg,dev,BOWL,,true,269,,,cb5aeb4b-5f3b-42a3-af1f-575f8088a556.jpg
+032.jpg,dev,BOWL,,true,365,500 1570 385 215,,28444522-fec5-4c2b-a1e0-391d66229544.jpg
+033.jpg,dev,BOWL,,false,324,,,477a5d6a-4e72-463a-ab33-fe4d0e9237a0.jpg
+034.jpg,dev,BOWL,,false,425,,,982baf6c-5735-442c-b861-aaf21b66a66a.jpg
+035.jpg,dev,BOWL,,true,521,,,65862e75-915e-42d1-9d36-54b9479ff38b.jpg
+036.jpg,test,BOWL,,false,521,,,3bf28123-7f7b-4b90-98c3-82517607d1a7.jpg
+037.jpg,dev,BOWL,,false,343,,second okra entry (66 g) was a typo for Rau muống,d92e454c-f10f-4f11-97e4-52c32d3ee2cb.jpg
+038.jpg,dev,BOWL,,true,628,,,3c827ed2-26a1-4802-b3ae-2b5f1422d3c2.jpg
+039.jpg,test,BOWL,,true,433,,,f87e5f92-98ff-4aa3-835f-abdab084967d.jpg
+040.jpg,test,BOWL,,true,274,430 1331 270 113,,91dfd14c-3ff1-4dcc-8c44-956941d819b7.jpg
+041.jpg,dev,BOWL,,true,337,275 1505 330 135,,ad642fdf-e6ee-4608-ae2f-059e17402f15.jpg

@@ -1,0 +1,169 @@
+photo,food,preparation,grams,includes_bone,original_text
+001.jpg,Gạo tẻ,BOILED,320,false,cơm
+001.jpg,Rau muống,BOILED,110,false,rau muống luộc
+001.jpg,Thịt heo,BRAISED,96.5,false,thịt kho tiêu (80% thịt)
+002.jpg,Gạo tẻ,BOILED,340,false,cơm
+002.jpg,Rau muống,BOILED,130,false,rau muống luộc
+002.jpg,Cánh gà,FRIED,77.2,true,cánh gà chiên (chưa trừ xương)
+002.jpg,Tôm,,17,false,tôm (đã trừ vỏ)
+003.jpg,Gạo tẻ,BOILED,329,false,cơm
+003.jpg,Rau muống,BOILED,114,false,rau muống luộc
+003.jpg,Đậu phụ,RAW,76,false,tàu hũ trắng
+003.jpg,Thịt ba chỉ,FRIED,24,false,thịt ba chỉ chiên
+003.jpg,Tôm,BOILED,22,false,tôm luộc (ko vỏ)
+004.jpg,Gạo tẻ,BOILED,340,false,cơm
+004.jpg,Bí đỏ,BOILED,200,false,bí đỏ luộc
+004.jpg,Cá hồi,,100,false,cá hồi có da
+005.jpg,Gạo tẻ,BOILED,323,false,cơm
+005.jpg,Đậu cô ve,BOILED,155,false,đậu que luộc
+005.jpg,Cá hồi,,13,false,cá hồi
+005.jpg,Cá hú,BRAISED,80,true,cá hú
+006.jpg,Gạo tẻ,BOILED,323,false,cơm
+006.jpg,Bầu + Dưa chuột,BOILED,161,false,bầu + dưa leo luộc
+006.jpg,Trứng gà,BOILED,51.9,false,trứng luộc
+006.jpg,Cá hú,BRAISED,80,true,cá hú
+007.jpg,Gạo tẻ,BOILED,334,false,cơm
+007.jpg,Đậu cô ve,BOILED,141,false,đậu que luộc
+007.jpg,Ức gà,,138,false,ức gà
+008.jpg,Gạo tẻ,BOILED,323,false,cơm
+008.jpg,Ức gà,,154,false,ức gà
+008.jpg,Đậu cô ve + Mướp đắng,BOILED,145,false,đậu que + khổ qua
+009.jpg,Gạo tẻ,BOILED,325,false,cơm
+009.jpg,Ức gà,,45,false,ức gà
+009.jpg,Thịt bò,FRIED,38,false,bò
+009.jpg,Trứng gà,BOILED,22,false,nửa quả trứng
+009.jpg,Cà chua,,40,false,cà chua
+009.jpg,Mướp đắng,BOILED,24,false,khổ qua
+009.jpg,Đậu cô ve,BOILED,16,false,đậu que
+010.jpg,Gạo tẻ,BOILED,322,false,cơm
+010.jpg,Trứng gà,BOILED,47,false,trứng
+010.jpg,Thịt bò,,77,false,bò
+010.jpg,Rau lang,BOILED,90,false,rau lang
+011.jpg,Gạo tẻ,BOILED,337,false,cơm
+011.jpg,Rau lang,BOILED,110,false,rau lang
+011.jpg,Cá nục,FRIED,100,true,cá biển
+012.jpg,Gạo tẻ,BOILED,324,false,cơm
+012.jpg,Rau muống,BOILED,100,false,rau muống luộc
+012.jpg,Cà chua,,75,false,cà chua
+012.jpg,Thịt bò,,50,false,thịt bò
+012.jpg,Trứng gà,BOILED,52,false,trứng gà luộc
+013.jpg,Gạo tẻ,BOILED,328,false,cơm
+013.jpg,Thịt bò,FRIED,80,false,bò
+013.jpg,Trứng gà,BOILED,47,false,trứng
+013.jpg,Dưa chuột + Cà rốt + Củ cải trắng,BOILED,150,false,dưa leo + cải đỏ + cải trắng
+014.jpg,Gạo tẻ,BOILED,308,false,cơm
+014.jpg,Mướp đắng,BOILED,104,false,khổ qua
+014.jpg,Cà rốt + Củ cải trắng + Dưa chuột,BOILED,56,false,cà rốt + cải trắng + dưa leo
+014.jpg,Thịt bò,FRIED,20,false,bò
+014.jpg,Trứng gà,BOILED,74,false,trứng
+015.jpg,Gạo tẻ,BOILED,323,false,cơm
+015.jpg,Thịt bò,FRIED,100,false,bò
+015.jpg,Cà rốt + Dưa chuột,BOILED,155,false,cải đỏ + dưa leo
+016.jpg,Gạo tẻ,BOILED,355,false,cơm
+016.jpg,Gan gà,,32,false,gan gà
+016.jpg,Tim gà,,13,false,tim gà
+016.jpg,Mề gà,,13,false,mề gà
+016.jpg,Trứng gà,BOILED,109,false,trứng gà
+016.jpg,Rau lang,BOILED,105,false,rau lang luộc
+017.jpg,Gạo tẻ,BOILED,350,false,cơm
+017.jpg,Rau lang,BOILED,100,false,rau lang
+017.jpg,Thịt bò,FRIED,79,false,thịt bò
+017.jpg,Trứng gà,BOILED,57,false,trứng
+018.jpg,Gạo tẻ,BOILED,325,false,cơm
+018.jpg,Mồng tơi,BOILED,59,false,mồng tơi
+018.jpg,Ức gà,BOILED,102,false,ức gà
+018.jpg,Trứng gà,BOILED,100,false,trứng gà
+019.jpg,Gạo tẻ,BOILED,317,false,cơm
+019.jpg,Rau lang,BOILED,60,false,rau lang
+019.jpg,Ức gà,,108,false,ức gà
+019.jpg,Trứng gà,BOILED,49,false,trứng gà
+020.jpg,Gạo tẻ,BOILED,437,false,cơm
+020.jpg,Thịt bò,,80,false,bò
+020.jpg,Bí đỏ,BOILED,170,false,bí đỏ
+021.jpg,Gạo tẻ,BOILED,332,false,cơm
+021.jpg,Bầu,BOILED,154,false,bầu
+021.jpg,Trứng gà,BOILED,52,false,trứng
+021.jpg,Cổ gà,FRIED,90,true,cổ gà
+022.jpg,Gạo tẻ,BOILED,320,false,cơm
+022.jpg,Cá nục,,75,true,cá biển
+022.jpg,Rau dền,BOILED,140,false,rau dền
+023.jpg,Gạo tẻ,BOILED,320,false,cơm
+023.jpg,Trứng gà,BOILED,50,false,trứng
+023.jpg,Cá nục,FRIED,30,true,cá biển
+023.jpg,Rau dền,BOILED,40,false,rau dền
+023.jpg,Mướp,BOILED,70,false,mướp luộc
+024.jpg,Gạo tẻ,BOILED,320,false,cơm
+024.jpg,Đậu bắp,BOILED,100,false,đậu bắp
+024.jpg,Cá nục,,80,true,cá biển
+024.jpg,Dứa,,30,false,thơm
+024.jpg,Cà chua,,25,false,cà chua
+025.jpg,Gạo tẻ,BOILED,320,false,cơm
+025.jpg,Cá nục,,70,true,cá biển
+025.jpg,Rau muống + Cà chua + Dứa + Dọc mùng,BOILED,120,false,rau muống + cà chua + khóm + bạc hà
+025.jpg,Đầu cá hồi,,35,true,đầu cá hồi (chưa trừ xương)
+026.jpg,Gạo tẻ,BOILED,325,false,cơm
+026.jpg,Rau muống + Dọc mùng + Cà chua + Dứa,BOILED,140,false,rau muống + bạc hà + cà chua + khóm
+026.jpg,Trứng cá hồi,BOILED,40,false,trứng cá hồi luộc
+026.jpg,Cá nục,,50,true,cá biển
+027.jpg,Gạo tẻ,BOILED,323,false,cơm
+027.jpg,Cá rô,,70,true,cá rô
+027.jpg,Đậu bắp,BOILED,60,false,đậu bắp
+027.jpg,Rau muống,,60,false,rau muống
+027.jpg,Trứng gà,BOILED,93,false,trứng
+028.jpg,Gạo tẻ,BOILED,324,false,cơm
+028.jpg,Bắp cải,BOILED,132,false,bắp cải
+028.jpg,Ức gà,,144,false,ức gà
+029.jpg,Gạo tẻ,BOILED,250,false,cơm
+029.jpg,Cải ngọt,BOILED,90,false,rau
+029.jpg,Đùi gà,,95,true,đùi gà (chưa trừ xương)
+029.jpg,Ức gà,,25,false,ức gà
+030.jpg,Cà chua,RAW,96,false,cà chua
+030.jpg,Gạo tẻ,BOILED,250,false,cơm
+030.jpg,Cánh gà,,100,true,"cánh gà (phần gần mình, chưa trừ xương)"
+030.jpg,Dọc mùng + Cà chua,BOILED,70,false,bạc hà + cà chua
+031.jpg,Gạo tẻ,BOILED,270,false,cơm
+031.jpg,Trứng gà,BOILED,30,false,trứng
+031.jpg,Cánh gà,,60,true,"cánh gà (phần gần mình, chưa trừ xương)"
+031.jpg,Cá nục,,33,true,cá biển (chưa trừ xương)
+031.jpg,Bắp cải,BOILED,138,false,bắp cải
+032.jpg,Gạo tẻ,BOILED,260,false,cơm
+032.jpg,Bí đỏ,BOILED,120,false,bí đỏ
+032.jpg,Bắp cải,BOILED,50,false,bắp cải
+032.jpg,Cánh gà,,43,true,"cánh gà (phần gần mình, chưa trừ xương)"
+032.jpg,Cá nục,FRIED,60,true,cá biển (chưa trừ xương)
+033.jpg,Gạo tẻ,BOILED,320,false,cơm
+033.jpg,Bí đỏ,BOILED,170,false,bí đỏ
+033.jpg,Cánh gà,,125,true,cánh gà (chưa trừ xương)
+034.jpg,Gạo tẻ,BOILED,257,false,cơm
+034.jpg,Cánh gà,,37,true,cánh gà (chưa trừ xương)
+034.jpg,Ức gà,BOILED,60,false,ức gà
+034.jpg,Bí đỏ,BOILED,105,false,bí đỏ
+034.jpg,Rau muống,BOILED,70,false,rau muống
+035.jpg,Gạo tẻ,BOILED,280,false,cơm
+035.jpg,Cánh gà,,30,true,cánh gà (chưa trừ xương)
+035.jpg,Tôm,,74,false,tôm
+035.jpg,Rau muống + Dọc mùng + Cà chua + Dứa,BOILED,147,false,rau muống + bạc hà + cà chua + khóm
+036.jpg,Gạo tẻ,BOILED,260,false,cơm
+036.jpg,Trứng gà,BOILED,48,false,trứng
+036.jpg,Tôm,,47,false,tôm
+036.jpg,Cải xoong,BOILED,84,false,rau xà lách xoong
+037.jpg,Gạo tẻ,BOILED,250,false,cơm
+037.jpg,Đậu bắp,BOILED,40,false,đậu bắp
+037.jpg,Rau muống,BOILED,66,false,đậu bắp
+037.jpg,Thịt heo,BRAISED,100,false,thịt heo (15% mỡ)
+037.jpg,Củ cải trắng,BRAISED,30,false,cải trắng
+038.jpg,Gạo tẻ,BOILED,250,false,cơm
+038.jpg,Đậu bắp,BOILED,100,false,đậu bắp
+038.jpg,Thịt heo,BRAISED,100,false,thịt (40% mỡ)
+038.jpg,Củ cải trắng,BRAISED,25,false,củ cải trắng
+039.jpg,Gạo tẻ,BOILED,237,false,cơm
+039.jpg,Rau muống,BOILED,80,false,rau muống luộc
+039.jpg,Ức gà,BOILED,100,false,ức gà luộc
+040.jpg,Gạo tẻ,BOILED,250,false,cơm
+040.jpg,Rau muống,BOILED,50,false,rau muống luộc
+040.jpg,Bắp cải,BOILED,59,false,bắp cải luộc
+040.jpg,Ức gà,BOILED,120,false,ức gà luộc
+041.jpg,Gạo tẻ,BOILED,277,false,cơm
+041.jpg,Trứng gà,BOILED,93,false,trứng luộc
+041.jpg,Rau muống,BOILED,100,false,rau muống luộc
+041.jpg,Ức gà,BOILED,40,false,ức gà luộc

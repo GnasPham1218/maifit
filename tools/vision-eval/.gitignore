@@ -1,0 +1,4 @@
+# Meal photos stay local: they show a private home. Only the labels are committed.
+photo/
+# Output of each run
+results/
